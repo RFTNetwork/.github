@@ -1,24 +1,25 @@
 
 <div align="center">
 
-<img src="https://github.com/RFTNetwork.png?size=200" width="130" alt="RIFT Network Logo" />
+<a href="https://riftapp.click">
+  <img src="https://raw.githubusercontent.com/RFTNetwork/.github/main/profile/rift-github-banner.webp" width="100%" alt="RIFT Network Official Banner"/>
+</a>
 
-# RIFT NETWORK
+<br/>
 
-### Your Activity. Real Rewards. The Future of RFT.
+[![Website](https://img.shields.io/badge/Website-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=white)](https://riftapp.click)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/RFTminer)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RFT_Official)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@RFTNetwork)
 
-**Web3 Gaming • Digital Identity • TON Blockchain**
+![Blockchain](https://img.shields.io/badge/Blockchain-TON-0098EA?style=flat-square)
+![Token](https://img.shields.io/badge/Token-RFT-D4AF37?style=flat-square)
+![SDK](https://img.shields.io/badge/Passport_SDK-v0.1.0-D4AF37?style=flat-square)
+![Status](https://img.shields.io/badge/SDK-Public_Preview-36CE78?style=flat-square)
 
-[![Website](https://img.shields.io/badge/Website-RIFT_Network-D4AF37?style=for-the-badge)](https://riftapp.click)
-[![Telegram](https://img.shields.io/badge/Telegram-Community-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/RFTminer)
-[![X](https://img.shields.io/badge/X-RIFT_Network-000000?style=for-the-badge&logo=x)](https://x.com/RFT_Official)
-[![TON](https://img.shields.io/badge/Blockchain-TON-0098EA?style=for-the-badge)](https://ton.org)
+**Your Activity. Real Rewards. The Future of RFT.**
 
----
-
-### Building the next generation of community-driven digital ecosystems.
-
-[Official Website](https://riftapp.click) • [Launch App](https://t.me/RFTminerbot/rift) • [Community](https://t.me/RFTOfficialChat)
+[Launch RIFT](https://t.me/RFTminerbot/rift) · [Whitepaper](https://riftapp.click/whitepaper/) · [Community](https://t.me/RFTOfficialChat)
 
 </div>
 
@@ -26,141 +27,180 @@
 
 ## About RIFT Network
 
-RIFT Network is a community-driven Web3 ecosystem built on The Open Network (TON), combining gamified experiences, digital identity, reputation, community participation and token-based rewards.
+RIFT Network is a community-driven Web3 ecosystem built on The Open Network (TON), combining gamified experiences, digital identity, reputation, token-based rewards and transparent distribution infrastructure.
 
-Our mission is to create an accessible digital ecosystem where meaningful participation and long-term engagement contribute to the growth of the network.
+Our mission is to build an accessible digital ecosystem where meaningful participation, identity and long-term engagement contribute to network growth.
 
-## RIFT Ecosystem
+## Ecosystem
 
 | Product | Description |
 | :--- | :--- |
-| RIFT Mini App | Interactive Telegram-based gaming experience |
-| RFT Token | Native token of the RIFT ecosystem |
+| RIFT Mini App | Telegram-based interactive gaming ecosystem |
+| RFT Token | Native ecosystem token on TON |
 | RIFT Passport | Digital identity and reputation infrastructure |
-| RIFT League | Competitive ranking and progression system |
+| RIFT League | Competitive ranking and progression |
 | RIFT Season Pass | Seasonal progression and rewards |
 | RIFT Gift Shop | Telegram Gifts integration |
 | RIFT Identity | Identity verification infrastructure |
 | RIFT Passport SDK | Developer integration tools |
+| Distribution Explorer | Distribution transparency and verification resources |
+
+---
 
 ## RFT Token
-
-RFT is the native token of the RIFT Network ecosystem, built on TON.
 
 | Specification | Details |
 | :--- | :--- |
 | Token Name | RIFT Network |
 | Symbol | RFT |
 | Blockchain | The Open Network (TON) |
-| Token Standard | TON Jetton |
+| Standard | TON Jetton |
 | Total Supply | 1,000,000,000 RFT |
 | Community Allocation | 70% |
 | Community Airdrop | 700,000,000 RFT |
 | Planned TGE | February 21, 2027 (UTC) |
 
-For official contract information, tokenomics and distribution details, please visit our official website.
+[Explore Token Specifications](https://github.com/RFTNetwork/rft-token)
 
-## Community Airdrop
+---
 
-RIFT Network introduces a participation-based community airdrop designed around meaningful activity and ecosystem engagement.
+## Official Repositories
 
-Participation includes:
+| Repository | Description |
+| :--- | :--- |
+| [rift-docs](https://github.com/RFTNetwork/rift-docs) | Official documentation, whitepaper and roadmap |
+| [rft-token](https://github.com/RFTNetwork/rft-token) | Token specifications and contract information |
+| [rift-security](https://github.com/RFTNetwork/rift-security) | Security policies and audit information |
+| [rift-passport-sdk](https://github.com/RFTNetwork/rift-passport-sdk) | JavaScript and Python developer SDK |
+| [rift-distribution](https://github.com/RFTNetwork/rift-distribution) | Distribution and allocation transparency |
 
-- Daily mining
-- Tasks and missions
-- Character progression
-- Community competitions
-- Daily rewards
-- Seasonal activities
-- Qualified referrals
-- Digital identity milestones
+Proprietary application code, internal security systems and production infrastructure are maintained privately.
 
-Final eligibility and token allocation are subject to official campaign rules.
+---
 
-[Join the RIFT Community Airdrop](https://t.me/RFTminerbot/rift)
+## Developer Center
 
-## RIFT Passport
+### RIFT Passport SDK
 
-RIFT Passport is designed to provide a digital identity and reputation layer within the RIFT ecosystem.
+Integrate digital identity and credential verification into compatible applications using the official RIFT Passport SDK.
 
-Its core capabilities include:
+| Feature | Specification |
+| :--- | :--- |
+| Languages | JavaScript & Python |
+| Current Version | v0.1.0 |
+| Release Channel | Public Preview |
+| Signature Algorithm | EdDSA |
+| Cryptographic Curve | Ed25519 |
+| Public Keys | JWKS |
+| API Contract | rft-passport-verification-v1 |
 
-- Digital identity credentials
-- Reputation and activity profiles
-- Identity verification
-- Account and wallet milestones
-- Community participation records
-- Developer integration through SDKs
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://github.com/RFTNetwork/rift-passport-sdk)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/RFTNetwork/rift-passport-sdk)
 
-Our vision is to enable meaningful and portable digital reputation across compatible ecosystems.
+### Developer Resources
+
+- [SDK Documentation](https://github.com/RFTNetwork/rift-passport-sdk)
+- [Latest Public Preview](https://github.com/RFTNetwork/rift-passport-sdk/releases/tag/v0.1.0)
+- [API Reference](https://github.com/RFTNetwork/rift-passport-sdk/blob/main/API.md)
+- [Integration Guide](https://github.com/RFTNetwork/rift-passport-sdk/blob/main/INTEGRATION.md)
+- [Code Examples](https://github.com/RFTNetwork/rift-passport-sdk/blob/main/EXAMPLES.md)
+- [Live API Contract](https://riftapp.click/api/partner/v1/passport/contract)
+- [Public Signing Keys](https://riftapp.click/api/passport/credential/jwks.json)
+- [SDK License](https://github.com/RFTNetwork/rift-passport-sdk/blob/main/LICENSE)
+
+### Commercial Integration
+
+Commercial use and production integration require prior written authorization from the lawful rights holder.
+
+For licensing, API access and partnership inquiries, contact RIFT Network through our official support channel.
+
+---
 
 ## Security & Transparency
 
-Security, transparency and responsible infrastructure development are core priorities of RIFT Network.
+RIFT Network prioritizes security, responsible infrastructure development and transparency.
 
-Our approach includes:
+Our security architecture includes:
 
+- Digital credential signing using Ed25519
+- Public key verification infrastructure
+- Server-side validation
 - Wallet ownership verification
 - Identity verification
-- Anti-abuse and anti-Sybil measures
-- Server-side validation
-- Token distribution transparency
-- Security monitoring
-- Access control and infrastructure protection
+- Anti-abuse and anti-Sybil systems
+- Distribution verification resources
+- Infrastructure access controls
 
-Official security documentation and audit information should be obtained through verified RIFT Network channels.
+### Verification Resources
+
+| Resource | Link |
+| :--- | :--- |
+| Passport Verification | [Verify Passport](https://riftapp.click/passport/verify/) |
+| Distribution Explorer | [Open Explorer](https://riftapp.click/audit/) |
+| Security Policies | [Security Repository](https://github.com/RFTNetwork/rift-security) |
+| Contract Information | [Token Repository](https://github.com/RFTNetwork/rft-token) |
+| Vulnerability Reporting | [Security Policy](https://github.com/RFTNetwork/rift-security/blob/main/SECURITY.md) |
+
+Distribution verification and independent smart contract security auditing are distinct processes.
+
+---
 
 ## Development Roadmap
 
 | Period | Milestone |
 | :--- | :--- |
-| Q4 2026 | Community growth and airdrop campaign |
+| Q4 2026 | Community development and airdrop campaign |
 | Q1 2027 | Planned Token Generation Event |
 | Q2 2027 | Planned exchange expansion and partnerships |
 | Q3 2027+ | Ecosystem expansion and developer integrations |
 
-Roadmap milestones represent development objectives and may evolve as the ecosystem grows.
+Roadmap milestones represent development objectives.
 
-## Developer Resources
+[Explore the Official Roadmap](https://riftapp.click/roadmap/)
 
-This GitHub organization serves as the official technical and documentation hub for RIFT Network.
+---
 
-Public resources will include:
+## Documentation & Legal
 
-- Official documentation
-- Token specifications
-- Security documentation
-- Developer SDKs
-- Integration guides
-- Distribution documentation
-- Development changelogs
+- [Official Documentation](https://github.com/RFTNetwork/rift-docs)
+- [Whitepaper](https://riftapp.click/whitepaper/)
+- [Frequently Asked Questions](https://riftapp.click/faq/)
+- [Terms of Service](https://riftapp.click/terms/)
+- [Privacy Policy](https://riftapp.click/privacy/)
+- [Risk Disclosure](https://riftapp.click/risks/)
 
-Proprietary application code, internal security systems and production infrastructure are maintained privately.
+---
 
-## Official Links
+## Official Community
 
 | Platform | Official Link |
 | :--- | :--- |
 | Website | [riftapp.click](https://riftapp.click) |
 | Telegram Channel | [@RFTminer](https://t.me/RFTminer) |
-| Telegram Mini App | [Launch RIFT](https://t.me/RFTminerbot/rift) |
+| Telegram Mini App | [@RFTminerbot](https://t.me/RFTminerbot/rift) |
 | Telegram Community | [@RFTOfficialChat](https://t.me/RFTOfficialChat) |
 | X / Twitter | [@RFT_Official](https://x.com/RFT_Official) |
 | YouTube | [@RFTNetwork](https://www.youtube.com/@RFTNetwork) |
-| Official Support | [@RFTSupport_bot](https://t.me/RFTSupport_bot) |
+| Support | [@RFTSupport_bot](https://t.me/RFTSupport_bot) |
 | GitHub | [RFTNetwork](https://github.com/RFTNetwork) |
+
+---
 
 ## Intellectual Property
 
 Copyright © 2026 RIFT Network. All rights reserved.
 
-RIFT Network's proprietary software, branding, artwork, application systems and internal infrastructure are protected under applicable intellectual property laws.
+RIFT Network proprietary software, branding, artwork and internal infrastructure remain subject to applicable intellectual property rights.
 
-Public repositories are subject to their respective licenses and applicable platform terms. Public availability does not imply authorization to reproduce proprietary materials or impersonate RIFT Network.
+Public repositories are governed by their respective licenses and applicable platform terms.
+
+Commercial use of the RIFT Passport SDK requires prior written authorization.
 
 ---
 
 <div align="center">
+
+<img src="https://github.com/RFTNetwork.png?size=200" width="80" alt="RIFT Network Logo"/>
 
 ### RIFT NETWORK
 
@@ -168,6 +208,8 @@ Public repositories are subject to their respective licenses and applicable plat
 
 Your Activity. Real Rewards. The Future of RFT.
 
-**© 2026 RIFT Network**
+[Website](https://riftapp.click) · [Launch App](https://t.me/RFTminerbot/rift) · [GitHub](https://github.com/RFTNetwork)
+
+© 2026 RIFT Network
 
 </div>
